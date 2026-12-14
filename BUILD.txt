@@ -1,0 +1,7 @@
+MangaCam - cara build
+1. Buka folder MangaCam di Android Studio (Ladybug atau lebih baru).
+2. Tunggu Gradle Sync selesai.
+3. Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. Install APK di HP Android 10 (API 29) ke atas.
+Izin kamera dan mikrofon diminta saat pertama dibuka.
+Foto disimpan di Pictures/MangaCam, video di Movies/MangaCam.
